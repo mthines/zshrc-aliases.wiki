@@ -1,14 +1,14 @@
 Here the alias link
 
-#### Restarters
+### Restarters
 alias rapache='sudo apachectl restart'
 alias rmysql='sudo mysql.server restart'
 alias rmacdock='killall -KILL Dock'
 
-#### MySQL
+### MySQL
 alias loaddump='mysql -uroot -p'
 
-#### Git Aliases
+### Git Aliases
 alias gds='git diff --staged'
 alias gln='git log --name-status'
 alias gull='git pull'
@@ -21,7 +21,7 @@ alias gre='git revert'
 alias gmn='git merge --no-ff'
 alias gutd='gfa && git pull'
 
-#### Drush Aliases
+### Drush Aliases
 alias dr='drush'
 alias den='drush en'
 alias dis='drush dis'
@@ -43,6 +43,6 @@ alias dismessages='drush vset -y error_level 0'
 alias .build='./build.sh'
 alias .install='./install.sh'
 
-#### NPM Aliases
+### NPM Aliases
 alias nrw='npm run watch'
 alias nins='npm install'
